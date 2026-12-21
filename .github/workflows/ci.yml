@@ -36,7 +36,7 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v4
-      - uses: yokawasa/action-setup-kube-tools@f8b2f6cdd1eb8575530049beacfe5d04c0ea8944 # v0.14.1
+      - uses: yokawasa/action-setup-kube-tools@6b6802b7eab7589aa392b4eabc673f638f444ecf # v0.15.1
         with:
           # helm + kustomize >=5.8 (OCI helmCharts support): platform/kueue renders the upstream
           # Kueue chart through `kustomize build --enable-helm` to scope its Job/Pod webhooks.
